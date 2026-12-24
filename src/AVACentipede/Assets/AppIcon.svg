@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVACentipede's icon: a many-segmented bug winding across a garden of toadstools, with a bolt fired up at it
+       from below, on a dark-earth tile. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh
+       after changing it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e2414"/>
+      <stop offset="1" stop-color="#050c06"/>
+    </linearGradient>
+    <radialGradient id="seg" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#d8ff7a"/>
+      <stop offset="1" stop-color="#4aa82a"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#panel)"/>
+  <!-- toadstools -->
+  <g stroke="#050c06" stroke-width="4" stroke-linejoin="round">
+    <path d="M60 196 h16 v24 h-16 z" fill="#f2e6c8"/>
+    <path d="M44 198 a24 20 0 0 1 48 0 z" fill="#e8508a"/>
+    <path d="M172 168 h14 v20 h-14 z" fill="#f2e6c8"/>
+    <path d="M158 170 a21 18 0 0 1 42 0 z" fill="#e8508a"/>
+  </g>
+  <g fill="#ffe0f0"><circle cx="60" cy="188" r="4"/><circle cx="76" cy="186" r="3"/><circle cx="172" cy="162" r="3"/><circle cx="187" cy="161" r="3.5"/></g>
+  <!-- the bolt and the blaster -->
+  <path d="M128 150 V178" stroke="#fff6a0" stroke-width="7" stroke-linecap="round"/>
+  <path d="M112 226 L128 196 L144 226 Z" fill="#5ac8ff" stroke="#050c06" stroke-width="4" stroke-linejoin="round"/>
+  <!-- the bug: legs, body segments and a head with eyes and feelers -->
+  <g stroke="#ffb84a" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M66.7 127.6 l-4 10 M82.7 127.6 l4 10"/>
+    <path d="M93.3 137.4 l-4 10 M109.3 137.4 l4 10"/>
+    <path d="M120.0 134.9 l-4 10 M136.0 134.9 l4 10"/>
+    <path d="M146.7 121.4 l-4 10 M162.7 121.4 l4 10"/>
+    <path d="M173.3 102.8 l-4 10 M189.3 102.8 l4 10"/>
+    <path d="M200.0 87.3 l-4 10 M216.0 87.3 l4 10"/>
+    <path d="M42.0 82.0 q-6 -16 -18 -14 M54.0 82.0 q2 -18 14 -20"/>
+  </g>
+  <circle cx="208.0" cy="73.3" r="17" fill="url(#seg)" stroke="#0a1408" stroke-width="4"/>
+  <circle cx="181.3" cy="88.8" r="17" fill="url(#seg)" stroke="#0a1408" stroke-width="4"/>
+  <circle cx="154.7" cy="107.4" r="17" fill="url(#seg)" stroke="#0a1408" stroke-width="4"/>
+  <circle cx="128.0" cy="120.9" r="17" fill="url(#seg)" stroke="#0a1408" stroke-width="4"/>
+  <circle cx="101.3" cy="123.4" r="17" fill="url(#seg)" stroke="#0a1408" stroke-width="4"/>
+  <circle cx="74.7" cy="113.6" r="17" fill="url(#seg)" stroke="#0a1408" stroke-width="4"/>
+  <circle cx="48.0" cy="96.0" r="20" fill="#ff8a2a" stroke="#0a1408" stroke-width="4"/>
+  <circle cx="41.0" cy="93.0" r="4.5" fill="#0a1408"/>
+  <circle cx="55.0" cy="93.0" r="4.5" fill="#0a1408"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#4a8a4a" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
